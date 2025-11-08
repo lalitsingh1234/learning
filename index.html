@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>guess the color</title>
+</head>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        
+    }
+    :root{
+        --color1: rgb(246, 243, 243);
+    }
+    body{
+        background-color: var(--color1);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+        flex-direction:column;
+
+    h1{
+        font-size: 40px;
+        font-family:sans-serif;
+        color:rgb(74, 74, 1);
+        text-align:center;
+    }
+    p{
+        font-size:20px;
+        margin:20px 0;
+        background-color: aquamarine;
+        margin :3dvh;
+        width:300px;
+        border-radius:20px;
+        text-align:center;
+        padding:10px;
+        font-family:serif;
+
+    }
+    .cardsout{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        align-items:center;
+        /*background-color: green;
+        */
+        width:400px;
+
+
+
+    }
+    .card{
+        width:100px;
+        height:100px;
+        background-color:rgb(226, 154, 211);
+        margin:10px;
+        cursor:pointer;
+        border-radius:15px;
+    }
+    }
+</style>
+<body>
+<h1>
+    guess the color game
+</h1>
+<p> RGB (0,0,0)</p>
+
+<div class="cardsout">
+    <div class="card" onclick="checkanswer()" ></div>
+    <div class="card" onclick="checkanswer()"></div>
+    <div class="card" onclick="checkanswer()"></div>
+    <div class="card" onclick="checkanswer()"></div>
+    <div class="card" onclick="checkanswer()"></div>
+    <div class="card" onclick="checkanswer()"></div> 
+    <div class="card" onclick="checkanswer()"></div>
+    <div class="card" onclick="checkanswer()"></div>
+    <div class="card" onclick="checkanswer()"></div>
+</div>
+    
+</body>
+<script>
+
+const checkanswer = () => { 
+   alert("wrong answer try again"); 
+}
+</script>
+</html>
